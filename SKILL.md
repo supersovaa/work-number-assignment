@@ -7,6 +7,13 @@ description: Use when starting implementation work or managing existing work-num
 
 At the start of new work, decide whether it needs a number and, if so, which series owns it. Apply the corresponding lifecycle rules when assigning or retiring a series, assigning numbers, finalizing or reopening a major, or recording replanning.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 実装 | 実装作業を開始して作業番号を割り当てる |
+| 運用・保守 | 作業番号と番号系列を管理する |
+
 ## Number format
 
 Use:
